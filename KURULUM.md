@@ -2,7 +2,7 @@
 
 ## En kolay yol
 
-Terminal istemiyorsan resmi masaüstü uygulamasını kur: [Claude](https://claude.com/download) veya [ChatGPT](https://chatgpt.com/download). Aboneliğinle giriş yap.
+Terminal istemiyorsan resmi masaüstü uygulamasını kur: [Claude](https://claude.com/download) , [ChatGPT](https://chatgpt.com/download) veya Gemini kullanan [Antigravity](https://antigravity.google/). Hesabınla giriş yap. Antigravity'nin ücretsiz planı da var.
 
 ## Terminal yolu
 
@@ -23,6 +23,12 @@ npm install -g @anthropic-ai/claude-code
 npm install -g @openai/codex
 ```
 
+```powershell
+winget install Google.AntigravityCLI
+```
+
+Eski eğitimlerdeki Gemini CLI, kişisel Google hesaplarında 18 Haziran 2026'da yerini Antigravity CLI'a bıraktı.
+
 Boş bir klasör aç ve içinde başlat:
 
 ```powershell
@@ -31,7 +37,7 @@ cd ilk-proje
 claude
 ```
 
-Codex kullanıyorsan son satıra `codex` yaz. Açılan sayfada giriş yap.
+Codex kullanıyorsan son satıra `codex`, Antigravity kullanıyorsan `agy` yaz. Açılan sayfada giriş yap.
 
 ## Kontrol
 

@@ -8,6 +8,9 @@ Hepsini kurma. Yapacağın işe bak, o bölümden bir araçla başla. Kurmadan �
 |---|---|
 | [Claude Code](https://claude.com/product/claude-code) | Dosyalarınla çalışan ajan |
 | [Codex](https://github.com/openai/codex) | Dosyalarınla çalışan ajan |
+| [Antigravity](https://antigravity.google/) | Google'ın Gemini kullanan ajanı, ücretsiz planı var |
+| [Grok](https://x.ai/) | Sohbet ve Grok Build ajanı |
+| [GitHub Copilot](https://github.com/features/copilot) | Kod düzenleyicide ve terminalde yardımcı |
 | [OpenCode](https://opencode.ai/) | Farklı modellerle çalışan açık kaynak ajan |
 | [Node.js](https://nodejs.org/) | Web araçlarının çoğunu çalıştırır |
 | [uv](https://docs.astral.sh/uv/) | Python araçlarını kolay kurar |
@@ -15,6 +18,19 @@ Hepsini kurma. Yapacağın işe bak, o bölümden bir araçla başla. Kurmadan �
 | [GitHub CLI](https://cli.github.com/) | Terminalden GitHub |
 | [VS Code](https://code.visualstudio.com/) | Kod ve metin düzenleyici |
 | [Pinokio](https://pinokio.co/) | Yapay zeka programlarını tıklayarak kurma |
+
+## Sohbet ve araştırma
+
+| Araç | Ne işe yarar |
+|---|---|
+| [Claude](https://claude.ai/) | Yazı, belge ve kod |
+| [ChatGPT](https://chatgpt.com/) | Genel sohbet ve görsel üretme |
+| [Gemini](https://gemini.google.com/) | Google'ın yapay zekası; Gmail ve Dokümanlar ile çalışır |
+| [NotebookLM](https://notebooklm.google.com/) | Verdiğin kaynaklara göre cevap verir |
+| [Perplexity](https://www.perplexity.ai/) | Kaynak göstererek web araması |
+| [DeepSeek](https://www.deepseek.com/) | Açık ağırlıklı modeller ve sohbet |
+| [Qwen](https://qwen.ai/) | Açık ağırlıklı modeller ve sohbet |
+| [Kimi](https://www.kimi.com/) | Sohbet ve kod modelleri |
 
 ## Video ve hareketli grafik
 

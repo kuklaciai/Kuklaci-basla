@@ -1,6 +1,10 @@
 # Kuklaci: Yapay Zekaya Buradan Başla
 
+![Kuklacı Buradan Başla: yapay zekaya sıfırdan giriş](gorseller/kapak.png)
+
 "Yapay Zekaya Bugün Başlasaydım Böyle Başlardım" videosunun alet çantası. Sıfırdan başlayan biri için sıralı yol.
+
+**[Kuruluma geç](KURULUM.md)** · [Sözlük](SOZLUK.md) · [Araç listesi](ARACLAR.md) · [YouTube](https://www.youtube.com/@kuklaciai)
 
 ## Yol
 

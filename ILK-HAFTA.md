@@ -3,7 +3,7 @@
 | Gün | Görev | Bitti sayılır |
 |---|---|---|
 | 1 | Ne yapacağını seç, sözlüğün ilk tablosunu oku | Tek cümlelik hedefin var |
-| 2 | Aboneliğini al, ajanını kur | Ajan sana cevap veriyor |
+| 2 | Ücretsiz veya ücretli planını seç, ajanını kur | Ajan sana cevap veriyor |
 | 3 | İlk küçük işini yaptır | Açılan bir dosya veya sayfa var |
 | 4 | Talimat dosyanı yaz | Ajan tercihlerini yeni sohbette biliyor |
 | 5 | Bir skill veya MCP ekle | Ajan yeni bir iş yapabiliyor |
@@ -27,7 +27,7 @@ Ek paket kurma. Önce planını iki cümleyle söyle, sonra yap ve nasıl açaca
 
 ## İlk talimat dosyan
 
-Claude Code için `CLAUDE.md`, Codex için `AGENTS.md`:
+Claude Code için `CLAUDE.md`, Codex için `AGENTS.md`, Antigravity için `AGENTS.md` veya `GEMINI.md`:
 
 ```markdown
 - Türkçe ve kısa cevap ver.

@@ -25,7 +25,7 @@
 
 | Kelime | Ne demek |
 |---|---|
-| Harness | Modele dosya, araç ve kural sağlayan program (ör. Claude Code) |
+| Harness | Modele dosya, araç ve kural sağlayan program (ör. Claude Code, Codex, Antigravity) |
 | Alt ajan (subagent) | Ana ajanın iş verdiği yardımcı |
 | Sistem talimatı | Modelin her cevaptan önce uyduğu temel kurallar |
 | Hook | Belirli bir olayda kendiliğinden çalışan komut |
