@@ -19,21 +19,21 @@ Fiyatlar Aralık 2026'da kontrol edildi, ABD doları ve vergi hariçtir. Satın 
 
 ## Kota nasıl çalışır?
 
-Oyundaki enerji barı gibidir. İki bar vardır:
+İki ayrı limit vardır:
 
-- **5 saatlik bar:** Kısa süreli kullanım. Claude'da süre ilk mesajınla başlar, beş saat sonra yenilenir.
-- **7 günlük bar:** Haftalık toplam. 5 saatlik bar dolsa bile haftalık bar bittiyse beklersin.
+- **5 saatlik limit:** Kısa süreli kullanım. Claude'da süre ilk mesajınla başlar, beş saat sonra yenilenir.
+- **7 günlük limit:** Haftalık toplam. 5 saatlik limit yenilense bile haftalık limit bittiyse beklersin.
 
-İki bar ayrı ayrı yenilenir. Yenilenme saatini hesabının kullanım sayfasında görürsün. Claude Code'da `/usage`, Codex'te `/status` yaz. Şirketler bu kuralları sık değiştirir.
+İki limit ayrı ayrı yenilenir. Yenilenme saatini hesabının kullanım sayfasında görürsün. Claude Code'da `/usage`, Codex'te `/status` yaz. Şirketler bu kuralları sık değiştirir.
 
-## Barı ne tüketir?
+## Kotayı ne tüketir?
 
 - **Token:** Modelin okuduğu ve yazdığı metin parçaları. Uzun sohbet, büyük dosya ve uzun cevap çok token demektir.
-- **Model:** Güçlü model barı daha hızlı bitirir.
-- **Çaba (effort):** Modelin ne kadar düşüneceği. Oyundaki grafik ayarı gibi: en yüksekte her şey daha ağır çalışır.
+- **Model:** Güçlü model kotayı daha hızlı bitirir.
+- **Çaba (effort):** Modelin cevaptan önce ne kadar düşüneceği. Yüksek çaba daha çok kota harcar.
 - **Ajan sayısı:** Her ajan ayrı token harcar.
 
-## Barı uzun kullanma
+## Kotayı uzun kullanma
 
 1. Yeni konu için yeni sohbet aç.
 2. Basit işte hızlı model ve düşük çaba, zor işte güçlü model ve yüksek çaba kullan.

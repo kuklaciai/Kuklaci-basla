@@ -2,24 +2,24 @@
 
 ## Önce bunlar
 
-| Kelime | Ne demek | Oyunda olsa |
-|---|---|---|
-| Model (LLM) | Cevabı üreten beyin | Seçtiğin karakter |
-| Prompt | Modele yazdığın istek | Verdiğin komut |
-| Token | Modelin okuyup yazdığı metin parçası | Harcanan enerji |
-| Bağlam (context) | Modelin o anda aklında tuttuğu her şey | Envanter: dolunca bir şey dışarıda kalır |
-| Halüsinasyon | Modelin emin konuşarak uydurması | Yanlış yeri gösteren harita |
-| Ajan (agent) | Yalnız konuşmayan, dosya açıp komut çalıştıran yapay zeka | Görevi senin yerine yapan karakter |
-| Çalışma ekibi | Farklı işleri bölüşen birkaç ajan | Rolleri ayrı takım |
-| Hafıza | Yeni sohbette de hatırlansın diye saklanan notlar | Kayıt dosyası |
-| Skill (beceri) | Bir işin tarifini içeren, tekrar kullanılan talimat | Yetenek kitabı |
-| MCP | Yapay zekayı başka programlara bağlayan standart | Ek donanım yuvası |
-| CLI (terminal) | Bilgisayara yazıyla komut verdiğin pencere | Konsol |
-| Repo | Projenin dosyaları ve geçmişi | Bütün kayıtların klasörü |
-| GitHub | Repoların paylaşıldığı site | Kod için mod sitesi |
-| Hugging Face | Modellerin, veri setlerinin ve demoların paylaşıldığı site | Karakter ve eşya pazarı |
-| Kota (limit) | Belirli sürede kullanabileceğin miktar | Enerji barı |
-| Çaba (effort) | Modelin cevaptan önce ne kadar düşüneceği | Grafik ayarı |
+| Kelime | Ne demek |
+|---|---|
+| Model (LLM) | Cevabı üreten beyin |
+| Prompt | Modele yazdığın istek |
+| Token | Modelin okuyup yazdığı metin parçası |
+| Bağlam (context) | Modelin o anda aklında tuttuğu her şey |
+| Halüsinasyon | Modelin emin konuşarak uydurması |
+| Ajan (agent) | Yalnız konuşmayan, dosya açıp komut çalıştıran yapay zeka |
+| Çalışma ekibi | Farklı işleri bölüşen birkaç ajan |
+| Hafıza | Yeni sohbette de hatırlansın diye saklanan notlar |
+| Skill (beceri) | Bir işin tarifini içeren, tekrar kullanılan talimat |
+| MCP | Yapay zekayı başka programlara bağlayan standart |
+| CLI (terminal) | Bilgisayara yazıyla komut verdiğin pencere |
+| Repo | Projenin dosyaları ve geçmişi |
+| GitHub | Repoların paylaşıldığı site |
+| Hugging Face | Modellerin, veri setlerinin ve demoların paylaşıldığı site |
+| Kota (limit) | Belirli sürede kullanabileceğin miktar |
+| Çaba (effort) | Modelin cevaptan önce ne kadar düşüneceği |
 
 ## Yapay zeka
 
